@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="830" viewBox="0 0 1500 830"
+ font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#495057"/></marker>
+<marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7048E8"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="90.0" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057" letter-spacing="1">ПОЛЬЗОВАТЕЛЬ</text>
+<text x="400.0" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057" letter-spacing="1">ИНТЕРФЕЙС</text>
+<text x="680.0" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057" letter-spacing="1">ИИ (МОДЕЛЬ И ПРОМПТ)</text>
+<text x="1015.0" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057" letter-spacing="1">ДАННЫЕ / БАЗА ЗНАНИЙ</text>
+<text x="1340.0" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#495057" letter-spacing="1">РЕЗУЛЬТАТ</text>
+<rect x="20" y="95" width="140" height="680" rx="14" fill="#F1F3F5" stroke="#868E96" stroke-width="2.5"/>
+<text x="90.0" y="418.0" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Пользователь</text>
+<text x="90.0" y="442.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">студент или</text>
+<text x="90.0" y="466.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">житель Алматы</text>
+<rect x="310" y="95" width="180" height="680" rx="14" fill="#E7F1FF" stroke="#2F6FDB" stroke-width="2.5"/>
+<text x="400.0" y="394.0" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Telegram-бот</text>
+<text x="400.0" y="418.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">Python + aiogram</text>
+<text x="400.0" y="442.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529"></text>
+<text x="400.0" y="466.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">кнопки, сценарий,</text>
+<text x="400.0" y="490.0" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">память разговора</text>
+<line x1="160" y1="157.5" x2="306" y2="157.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="235.0" y="147.5" text-anchor="middle" font-size="15" fill="#495057">📷 фото упаковки</text>
+<rect x="540" y="95" width="280" height="125" rx="14" fill="#F3EEFF" stroke="#7048E8" stroke-width="2.5"/>
+<text x="680.0" y="128.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Gemini 3.5 Flash-Lite</text>
+<text x="680.0" y="152.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">распознаёт предметы на фото</text>
+<text x="680.0" y="176.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">→ материал, уверенность,</text>
+<text x="680.0" y="200.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">объяснение (JSON)</text>
+<line x1="490" y1="157.5" x2="536" y2="157.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="880" y="95" width="270" height="125" rx="14" fill="#E9F7EF" stroke="#2B8A3E" stroke-width="2.5"/>
+<text x="1015.0" y="140.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">materials.json</text>
+<text x="1015.0" y="164.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">18 материалов и правила</text>
+<text x="1015.0" y="188.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">подготовки к сдаче</text>
+<line x1="820" y1="157.5" x2="876" y2="157.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1200" y="95" width="280" height="125" rx="14" fill="#FFF4E6" stroke="#E8590C" stroke-width="2.5"/>
+<text x="1340.0" y="140.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Материал и уверенность, %</text>
+<text x="1340.0" y="164.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">как подготовить к сдаче</text>
+<text x="1340.0" y="188.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">&lt; 60% → выбор кнопкой</text>
+<line x1="1150" y1="157.5" x2="1196" y2="157.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="160" y1="342.5" x2="306" y2="342.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="235.0" y="332.5" text-anchor="middle" font-size="15" fill="#495057">💬 вопрос текстом</text>
+<rect x="540" y="280" width="280" height="125" rx="14" fill="#F3EEFF" stroke="#7048E8" stroke-width="2.5"/>
+<text x="680.0" y="325.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Gemini 3.5 Flash-Lite</text>
+<text x="680.0" y="349.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">отвечает только</text>
+<text x="680.0" y="373.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">по базе знаний</text>
+<line x1="490" y1="342.5" x2="536" y2="342.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="880" y="280" width="270" height="125" rx="14" fill="#E9F7EF" stroke="#2B8A3E" stroke-width="2.5"/>
+<text x="1015.0" y="325.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">materials.json</text>
+<text x="1015.0" y="349.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">+ предметы с последнего фото</text>
+<text x="1015.0" y="373.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">+ 3 последних сообщения</text>
+<line x1="820" y1="342.5" x2="876" y2="342.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1200" y="280" width="280" height="125" rx="14" fill="#FFF4E6" stroke="#E8590C" stroke-width="2.5"/>
+<text x="1340.0" y="325.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Короткий ответ</text>
+<text x="1340.0" y="349.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">без выдумок;</text>
+<text x="1340.0" y="373.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">не про отходы → отказ</text>
+<line x1="1150" y1="342.5" x2="1196" y2="342.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="160" y1="527.5" x2="306" y2="527.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="235.0" y="517.5" text-anchor="middle" font-size="15" fill="#495057">📍 геолокация</text>
+<rect x="540" y="465" width="280" height="125" rx="14" fill="#FFFFFF" stroke="#ADB5BD" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="680.0" y="510.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#868E96">Без ИИ:</text>
+<text x="680.0" y="534.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#868E96">поиск по расстоянию</text>
+<text x="680.0" y="558.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#868E96">(kb.py)</text>
+<line x1="490" y1="527.5" x2="536" y2="527.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="880" y="465" width="270" height="125" rx="14" fill="#E9F7EF" stroke="#2B8A3E" stroke-width="2.5"/>
+<text x="1015.0" y="498.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">points.csv</text>
+<text x="1015.0" y="522.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">28 пунктов Алматы</text>
+<text x="1015.0" y="546.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">(OpenStreetMap и др.)</text>
+<text x="1015.0" y="570.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">фильтр по материалам</text>
+<line x1="820" y1="527.5" x2="876" y2="527.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1200" y="465" width="280" height="125" rx="14" fill="#FFF4E6" stroke="#E8590C" stroke-width="2.5"/>
+<text x="1340.0" y="510.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">3 ближайших пункта</text>
+<text x="1340.0" y="534.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">расстояние, адрес,</text>
+<text x="1340.0" y="558.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">ссылка на карту</text>
+<line x1="1150" y1="527.5" x2="1196" y2="527.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<line x1="160" y1="712.5" x2="306" y2="712.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="235.0" y="702.5" text-anchor="middle" font-size="15" fill="#495057">✅ «Я сдал»</text>
+<rect x="540" y="650" width="280" height="125" rx="14" fill="#FFFFFF" stroke="#ADB5BD" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="680.0" y="707.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#868E96">Без ИИ:</text>
+<text x="680.0" y="731.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#868E96">подсчёт предметов</text>
+<line x1="490" y1="712.5" x2="536" y2="712.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="880" y="650" width="270" height="125" rx="14" fill="#E9F7EF" stroke="#2B8A3E" stroke-width="2.5"/>
+<text x="1015.0" y="695.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">stats.json</text>
+<text x="1015.0" y="719.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">сданные предметы</text>
+<text x="1015.0" y="743.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">по материалам</text>
+<line x1="820" y1="712.5" x2="876" y2="712.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="1200" y="650" width="280" height="125" rx="14" fill="#FFF4E6" stroke="#E8590C" stroke-width="2.5"/>
+<text x="1340.0" y="707.5" text-anchor="middle" font-size="19" font-weight="700" fill="#212529">Личная статистика</text>
+<text x="1340.0" y="731.5" text-anchor="middle" font-size="16.5" font-weight="400" fill="#212529">сколько и чего сдано</text>
+<line x1="1150" y1="712.5" x2="1196" y2="712.5" stroke="#495057" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="680.0" y="242" text-anchor="middle" font-size="14.5" fill="#7048E8">при перегрузке → запасные модели:</text>
+<text x="680.0" y="261" text-anchor="middle" font-size="14.5" fill="#7048E8">Gemini 3.1 Flash-Lite, 3.8 Flash</text>
+<path d="M 820 205 L 845 205 L 845 495 L 876 495" fill="none" stroke="#7048E8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahp)"/>
+<text x="852" y="258" font-size="14" fill="#7048E8">материалы с фото</text>
+</svg>
